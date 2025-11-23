@@ -1,0 +1,134 @@
+*{
+    margin:0;
+    font-family:Arial;
+    border: border-box;
+}
+.navbar{
+    height:60px;
+    background-color :#0f0f0f;
+    color:black;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.nav-logo{
+    height:50px;
+    width:100px;
+}
+.logo{
+    background-image: url("amazon_logo.png");
+    height:50px;
+    width:100%;
+    background-size: cover;
+}
+.border{
+    border:2px solid  transparent;
+}
+.border:hover{
+    border:2px solid blue;
+}
+p{
+    color: antiquewhite;
+}
+.adress1{
+    font-size: large;
+    font-weight: bold;
+    color: blue;
+    margin-left: 15px;
+    margin-bottom: 10px;
+}
+.adress2{
+    color: beige;
+    font-weight: bold;
+margin-left:15px;
+margin-bottom:10px;
+}
+.nav-search{
+    display: flex;
+    height: 40px;
+    width:400px;
+    border-radius: 4px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+.search-select{
+    background-color: #f3f3f3;
+    color: black;
+    width:30px;
+    text-align: center;
+    border-top-left-radius:4px ;
+    border-bottom-left-radius:4px;
+    border:none; 
+}
+.search-input{
+    width:500px;
+    font-size: 1rem;
+    border:none;
+}
+.search-icon{
+    width:45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5 rem;
+    background-color: coral;
+    border-top-right-radius:4px;
+    border-bottom-right-radius:4px;
+    color: #0f0f0f;
+}
+.nav-cart{
+    width:10px;
+    color: #f3f3f3;
+}
+.add-icon{
+    color: #f3f3f3;
+    display: flex;
+    align-items: center;
+}
+.second{
+    display: flex;
+}
+.pannel{
+height:40px;
+background-color: #222f3d;
+display: flex; 
+align-items: center;
+justify-content: space-evenly;
+}
+.pannel-option p{
+    display: inline;
+    color: #f3f3f3;
+    width:70%;
+    margin-left: 15px;
+}
+.panel-deals{
+    font-weight: bold;
+    color: antiquewhite;
+}
+.pannel-all{
+    color: antiquewhite;
+    font-weight: bold;
+}
+.hero-section{
+    background-image: url("hero.png");
+    height:600px;
+    background-size: cover;
+    
+}
+.hero-message{
+    background-color: black;
+    color:blanchedalmond;
+    height:40px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-message a{
+    color:#007185;
+    font-weight: 400;
+    font-size: large;
+}
+
+
+
+
